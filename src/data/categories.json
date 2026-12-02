@@ -1,0 +1,6 @@
+[{"id":"handloom","name":"Handloom","art":"weave","colors":["#C9A24A","#8E3B2F","#2F4A6B"]},
+{"id":"embroidery","name":"Embroidery","art":"stitch","colors":["#71866A","#DCCDB5","#F4EEE0"]},
+{"id":"pottery","name":"Pottery","art":"pot","colors":["#C47755","#9E5A3C","#EADFCB"]},
+{"id":"bamboo-cane","name":"Bamboo & Cane","art":"basket","colors":["#B98F57","#8A6A3A","#EFE6D2"]},
+{"id":"paintings","name":"Paintings","art":"paint","colors":["#C47755","#71866A","#F4EEE0"]},
+{"id":"jewellery","name":"Jewellery","art":"paint","colors":["#C9A24A","#6E5420","#DCCDB5"]}]
