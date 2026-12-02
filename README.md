@@ -17,7 +17,7 @@ Skilled artisans often have little digital presence, and buyers rarely see who m
 **Not implemented (needs a backend or future work):** accounts and authentication, payments and orders, cloud image upload, real delivery of enquiries to artisans, follow, voice input, editing an existing product, translations (English only), real photography (illustrated placeholders are used).
 
 ## Adding real photos
-Drop images into `src/assets/images/` named after the artisan or product id (for example `artisans/a1.jpg`, `products/p1.jpg`). They appear automatically; placeholders show where a photo is missing. See [docs/IMAGE_GUIDE.md](docs/IMAGE_GUIDE.md).
+Drop images into `src/assets/images/` named after the artisan or product id (for example `a1.jpg`, `p1.jpg`, `hero.jpg`). Folders are optional. They appear automatically; placeholders show where a photo is missing. See [docs/IMAGE_GUIDE.md](docs/IMAGE_GUIDE.md).
 
 ## Screenshots
 _Add screenshots to `docs/screenshots/` and link them here after running the app locally._
