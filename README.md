@@ -16,6 +16,9 @@ Skilled artisans often have little digital presence, and buyers rarely see who m
 
 **Not implemented (needs a backend or future work):** accounts and authentication, payments and orders, cloud image upload, real delivery of enquiries to artisans, follow, voice input, editing an existing product, translations (English only), real photography (illustrated placeholders are used).
 
+## Adding real photos
+Drop images into `src/assets/images/` named after the artisan or product id (for example `artisans/a1.jpg`, `products/p1.jpg`). They appear automatically; placeholders show where a photo is missing. See [docs/IMAGE_GUIDE.md](docs/IMAGE_GUIDE.md).
+
 ## Screenshots
 _Add screenshots to `docs/screenshots/` and link them here after running the app locally._
 
@@ -49,7 +52,8 @@ src/layouts/       SiteLayout (customer), StudioLayout (artisan)
 src/pages/         Home, Explore, ProductPage, ArtisanPage, Saved, Studio*
 src/data/          products.json, artisans.json, categories.json (demo data)
 src/hooks/         useStore (state + localStorage)
-src/utils/         format, image resizing
+src/utils/         format, image resizing, bundled-photo lookup
+src/assets/images/ real photographs (artisans/, products/, site/)
 docs/              product and technical documentation
 ```
 Docs: [overview](docs/PRODUCT_OVERVIEW.md), [requirements](docs/PRODUCT_REQUIREMENTS.md), [user flows](docs/USER_FLOWS.md), [design system](docs/DESIGN_SYSTEM.md), [architecture](docs/TECHNICAL_ARCHITECTURE.md), [roadmap](docs/DEVELOPMENT_ROADMAP.md).

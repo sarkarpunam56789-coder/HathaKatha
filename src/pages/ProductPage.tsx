@@ -1,7 +1,8 @@
 import { useState, type FormEvent } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { CheckCircle2, Heart } from 'lucide-react'
-import ProductImage from '../components/ProductImage'
+import Gallery from '../components/Gallery'
+import Avatar from '../components/Avatar'
 import Field from '../components/Field'
 import Empty from '../components/Empty'
 import { useStore } from '../hooks/useStore'
@@ -24,12 +25,12 @@ export default function ProductPage() {
   }
   return (
     <div className="grid gap-8 lg:grid-cols-2">
-      <ProductImage p={p} className="rounded-3xl lg:sticky lg:top-24 lg:self-start" />
+      <Gallery p={p} />
       <div>
         <div className="flex items-start justify-between gap-4"><h1 className="text-3xl md:text-4xl">{p.name}</h1><button onClick={() => toggleFav(p.id)} aria-pressed={fav} aria-label={fav ? 'Remove from saved' : 'Save this craft'} className="grid h-12 w-12 shrink-0 place-items-center rounded-full border-2 border-sand"><Heart className={fav ? 'fill-terracotta text-terracotta' : ''} /></button></div>
         <p className="mt-2 font-serif text-2xl text-terracotta-700">{formatPrice(p.price)}</p>
         <p className="mt-2"><span className="tag">{p.available ? 'Available' : 'Currently unavailable'}</span></p>
-        {a && <Link to={`/artisan/${a.id}`} className="mt-5 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-sm"><span className="grid h-12 w-12 place-items-center rounded-full bg-sand font-serif">{a.name.split(' ').map(w => w[0]).join('').slice(0, 2)}</span><span><b>Made by {a.name}</b><br /><span className="text-sm text-brown/70">{a.location}</span></span></Link>}
+        {a && <Link to={`/artisan/${a.id}`} className="mt-5 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-sm"><Avatar a={a} className="h-12 w-12" /><span><b>Made by {a.name}</b><br /><span className="text-sm text-brown/70">{a.location}</span></span></Link>}
         <h2 className="mt-7 text-xl">The story</h2><p className="mt-1 font-serif leading-relaxed">{p.story}</p>
         <h2 className="mt-6 text-xl">Materials</h2><p className="mt-1 text-brown/80">{p.materials}</p>
         <div className="mt-8 rounded-2xl bg-white p-5 shadow-sm">

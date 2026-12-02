@@ -1,1 +1,1 @@
-Place real, rights-cleared craft photographs here and reference them via the optional "image" field in src/data/products.json.
+Photos now live in src/assets/images/ (see the README there). Files in public/ are served as-is and are not used for craft photos.

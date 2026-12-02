@@ -2,7 +2,7 @@ import { useParams } from 'react-router-dom'
 import ProductCard from '../components/ProductCard'
 import Empty from '../components/Empty'
 import { useStore } from '../hooks/useStore'
-import { initials } from '../utils/format'
+import Avatar from '../components/Avatar'
 export default function ArtisanPage() {
   const { id = '' } = useParams(); const { artisanById, products } = useStore(); const a = artisanById(id)
   if (!a) return <Empty title="Artisan not found" text="This profile doesn’t exist." to="/explore" cta="Explore crafts" />
@@ -10,7 +10,7 @@ export default function ArtisanPage() {
   return (
     <div>
       <div className="flex flex-col items-center gap-5 text-center md:flex-row md:items-start md:text-left">
-        <span className="grid h-32 w-32 shrink-0 place-items-center rounded-full bg-sand font-serif text-4xl">{initials(a.name)}</span>
+        <Avatar a={a} className="h-32 w-32 text-4xl" />
         <div><h1 className="text-4xl">{a.name}</h1><p className="text-brown/70">{a.location}</p><p className="mt-2"><span className="tag">{a.speciality}</span> {id !== 'me' && <span className="tag">Demo profile</span>}</p>
           <p className="mt-4 max-w-2xl font-serif text-lg leading-relaxed">{a.story}</p></div>
       </div>
